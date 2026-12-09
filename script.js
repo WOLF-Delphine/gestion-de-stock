@@ -10,7 +10,7 @@ const articles = [
     contenuParUnite: 2000,
     prixUnitaire: 10,
     seuilSecurite: 20000,
-    quantiteEnStock: 35
+    quantiteEnStock: 35,
   },
   {
     fournisseur: "Ameri",
@@ -23,7 +23,7 @@ const articles = [
     contenuParUnite: 1,
     prixUnitaire: 0.4,
     seuilSecurite: 35000,
-    quantiteEnStock: 12620
+    quantiteEnStock: 12620,
   },
   {
     fournisseur: "Soluplastique",
@@ -36,9 +36,9 @@ const articles = [
     contenuParUnite: 1,
     prixUnitaire: 12,
     seuilSecurite: 30,
-    quantiteEnStock: 12
+    quantiteEnStock: 12,
   },
-   {
+  {
     fournisseur: "Barqplus",
     identifiantFournisseur: "1AB416",
     identifiantInterne: "122018",
@@ -49,7 +49,7 @@ const articles = [
     contenuParUnite: 1,
     prixUnitaire: 0.12,
     seuilSecurite: 60000,
-    quantiteEnStock: 78000
+    quantiteEnStock: 78000,
   },
   {
     fournisseur: "SuperNet",
@@ -62,6 +62,13 @@ const articles = [
     contenuParUnite: 1,
     prixUnitaire: 0.12,
     seuilSecurite: 30,
-    quantiteEnStock: 76
-  }
+    quantiteEnStock: 76,
+  },
 ];
+
+function afficheArticle(articles) {
+  for (let i = 0; i < articles.length; i++) {
+    console.log(articles[i].designationInterne + ":" + articles[i].quantiteEnStock + " " + articles[i].unite);
+  }
+}
+afficheArticle(articles);
