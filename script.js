@@ -90,10 +90,11 @@ console.log("Valeur totale du stock :" + calculValeurStock(articles) + "€");
 
 function commandeUrgente(articles) {
   for (let i = 0; i < articles.length; i++) {
-   if (articles[i].quantiteEnStock <= articles[i].seuilSecurite) {
+    const seuilEnUnite= articles[i].seuilSecurite/articles[i].contenuParUnite;
+   if (articles[i].quantiteEnStock <= seuilEnUnite) {
   console.log("COMMANDE URGENTE : " + articles[i].designationInterne);
 } else {
-  console.log("En stock : " + articles[i].designationInterne);
+  console.log("EN STOCK : " + articles[i].designationInterne);
 }
   }
 }
